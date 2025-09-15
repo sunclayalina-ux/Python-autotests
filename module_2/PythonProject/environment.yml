@@ -1,0 +1,16 @@
+name: skillbox_1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - requests
+  - pip
+  - pip:
+      - selenium
+      - webdriver-manager
+      - pytest
+      - pytest-html
+      - requests
+      - python-dotenv
+      - allure-pytest
+      - chromedriver-binary
