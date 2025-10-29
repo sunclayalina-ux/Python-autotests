@@ -23,35 +23,29 @@ class TestGitHub2:
         driver = set_up_browser
         driver.get("https://github.com/microsoft/vscode/graphs/commit-activity")
         time.sleep(10)
-        #WebDriverWait(driver, 10).until(
-        #EC.presence_of_element_located((By.CSS_SELECTOR, ".highcharts-background"))
-        #)
-
         chart_element = driver.find_element(By.XPATH,
         "//*[local-name()='svg']//*[local-name()='g' and contains(@class,'highcharts-series')]//*[local-name()='path'][3]")
         time.sleep(5)
-        # WebDriverWait(driver, 10).until(
-        # EC.presence_of_element_located((By.XPATH,
         actions = ActionChains(driver)
         actions.move_to_element(chart_element).perform()
-        time.sleep(10)
-        WebDriverWait(driver, 10).until(
-        EC.presence_of_element_located((By.CSS_SELECTOR, ".highcharts-label-box"))
+        time.sleep(5)
+        WebDriverWait(driver, 5).until(
+        EC.presence_of_element_located((By.CSS_SELECTOR, "div.highcharts-tooltip"))
         )
         chart_element_after_hover = driver.find_element(By.XPATH,
         "//*[local-name()='svg']//*[local-name()='g' and contains(@class,'highcharts-series')]//*[local-name()='path'][3]")
-        time.sleep(10)
+        time.sleep(5)
         attributes = chart_element_after_hover.get_property("attributes")
         print("Атрибуты элемента после наведения:")
         for attr in attributes:
             print(f" {attr['name']}: {attr['value']}")
         try:
-            tooltip = WebDriverWait(driver, 10).until(EC.visibility_of_element_located((By.CSS_SELECTOR, ".highcharts-tooltip-box"))
+            tooltip = WebDriverWait(driver, 10).until(EC.visibility_of_element_located((By.CSS_SELECTOR, "div.highcharts-tooltip"))
             )
-            time.sleep(10)
+            time.sleep(5)
             tooltip_text = tooltip.text
             if not tooltip_text.strip():
-                tooltip_text = tooltip.get_attribute('textContent') or tooltip.get_attribute('innerText') or ""
+                tooltip_text = tooltip.get_attribute('textContent') or tooltip.get_attribute('innerText')
 
             print(f"Текст тултипа: {tooltip_text}")
         except:
