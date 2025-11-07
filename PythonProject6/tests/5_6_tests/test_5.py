@@ -11,36 +11,31 @@ from selenium.webdriver.chrome.service import Service
 import time
 
 
-@pytest.fixture
-def set_up_browser():
-    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()))
-    driver.maximize_window()
-    yield driver
-    driver.quit()
-
 class TestGitHub2:
-    def test_chart2(self, set_up_browser):
-        driver = set_up_browser
-        driver.get("https://github.com/microsoft/vscode/graphs/commit-activity")
+    def test_chart2(self, selenium):
+        selenium.get("https://github.com/microsoft/vscode/graphs/commit-activity")
         time.sleep(10)
-        chart_element = driver.find_element(By.XPATH,
-        "//*[local-name()='svg']//*[local-name()='g' and contains(@class,'highcharts-series')]//*[local-name()='path'][3]")
+        chart_element = selenium.find_element(By.XPATH,
+        "//*[local-name()='svg']//*[local-name()='g' and contains(@class,'highcharts-series')]"
+        "//*[local-name()='path'][3]")
         time.sleep(5)
-        actions = ActionChains(driver)
+        actions = ActionChains(selenium)
         actions.move_to_element(chart_element).perform()
         time.sleep(5)
-        WebDriverWait(driver, 5).until(
+        WebDriverWait(selenium, 5).until(
         EC.presence_of_element_located((By.CSS_SELECTOR, "div.highcharts-tooltip"))
         )
-        chart_element_after_hover = driver.find_element(By.XPATH,
-        "//*[local-name()='svg']//*[local-name()='g' and contains(@class,'highcharts-series')]//*[local-name()='path'][3]")
+        chart_element_after_hover = selenium.find_element(By.XPATH,
+        "//*[local-name()='svg']//*[local-name()='g' and contains(@class,'highcharts-series')]"
+        "//*[local-name()='path'][3]")
         time.sleep(5)
         attributes = chart_element_after_hover.get_property("attributes")
         print("Атрибуты элемента после наведения:")
         for attr in attributes:
             print(f" {attr['name']}: {attr['value']}")
         try:
-            tooltip = WebDriverWait(driver, 10).until(EC.visibility_of_element_located((By.CSS_SELECTOR, "div.highcharts-tooltip"))
+            tooltip = WebDriverWait(selenium, 10).until(EC.visibility_of_element_located(
+                (By.CSS_SELECTOR, "div.highcharts-tooltip"))
             )
             time.sleep(5)
             tooltip_text = tooltip.text

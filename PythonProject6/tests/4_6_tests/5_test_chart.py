@@ -10,22 +10,13 @@ from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
 
-@pytest.fixture
-def set_up_browser():
-    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()))
-    driver.maximize_window()
-    yield driver
-    driver.quit()
-
 
 class TestGitHub:
-    def test_chart(self, set_up_browser):
-        driver = set_up_browser
-        driver.get("https://github.com/microsoft/vscode/graphs/commit-activity")
+    def test_chart(self, selenium):
+        selenium.get("https://github.com/microsoft/vscode/graphs/commit-activity")
         time.sleep(5)
-        chart_element = driver.find_element(By.CSS_SELECTOR, 'path[aria-label*="250"]')
-        actions = ActionChains(driver)
+        chart_element = selenium.find_element(By.CSS_SELECTOR, 'path[aria-label*="250"]')
+        actions = ActionChains(selenium)
         actions.move_to_element(chart_element).perform()
         time.sleep(5)
         pass
-

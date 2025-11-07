@@ -10,36 +10,29 @@ from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
 
-@pytest.fixture
-def set_up_browser():
-    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()))
-    driver.maximize_window()
-    yield driver
-    driver.quit()
 
 class TestSkillbox2:
-    def test_filter_skillbox2(self, set_up_browser):
-        driver = set_up_browser
-        driver.get("https://skillbox.ru/code/")
-        driver.find_element(By.XPATH, "//label[contains(., 'Профессия')]").click()
-        left_slider = driver.find_element(By.XPATH, "(//div[@role='slider'])[1]")
-        actions = ActionChains(driver)
+    def test_filter_skillbox2(self, selenium):
+        selenium.get("https://skillbox.ru/code/")
+        selenium.find_element(By.XPATH, "//label[contains(., 'Профессия')]").click()
+        left_slider = selenium.find_element(By.XPATH, "(//div[@role='slider'])[1]")
+        actions = ActionChains(selenium)
         actions.drag_and_drop_by_offset(left_slider, 100, 0).perform()
-        right_slider = driver.find_element(By.XPATH, "(//div[@role='slider'])[2]")
-        actions = ActionChains(driver)
+        right_slider = selenium.find_element(By.XPATH, "(//div[@role='slider'])[2]")
+        actions = ActionChains(selenium)
         actions.drag_and_drop_by_offset(right_slider, xoffset=-66, yoffset=0).perform()
         action_chains.release()
         time.sleep(5)
-        driver.find_element(By.XPATH, "//span[@class='filter-checkboxes-list__value'][contains(text(),'1С')]").click()
+        selenium.find_element(By.XPATH, "//span[@class='filter-checkboxes-list__value'][contains(text(),'1С')]").click()
         time.sleep(5)
-        self.verify_expected_courses(driver)
+        self.verify_expected_courses(selenium)
 
-    def verify_expected_courses(self, driver):
+    def verify_expected_courses(self, selenium):
         expected_courses = [
             "1С",
             "Программист"
         ]
-        course_cards = driver.find_elements(By.XPATH, "//article//div[1]//a[1]")
+        course_cards = selenium.find_elements(By.XPATH, "//article//div[1]//a[1]")
         found_courses = []
         for card in course_cards:
             course_name = card.text.strip()
