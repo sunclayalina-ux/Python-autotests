@@ -17,6 +17,7 @@ class BasePage:
         self.logger.info(f"Клик по элементу: {element_name}")
         element = self.find_element(locator, element_name)
         element.click()
+        self.logger.info(f"Элемент {element_name} успешно кликнут")
 
     @allure.step("Ввод текста '{text}' в элемент: {element_name}")
     def enter_text(self, locator, text, element_name=""):

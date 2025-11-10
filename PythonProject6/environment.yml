@@ -15,5 +15,5 @@ dependencies:
       - allure-pytest
       - chromedriver-binary
       - flake8
-      - utilsp
+      - utils
       - pytest-xdist

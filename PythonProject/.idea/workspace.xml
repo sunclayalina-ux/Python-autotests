@@ -4,68 +4,39 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6d6a679f-92dc-4c6b-a06e-215c1b7178eb" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/.flake8" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/.idea/PythonProject6.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/environment.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/pages/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/pages/base_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/pytest.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/src/fixtures/browser.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/tests/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/tests/log.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/tests/logging.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/tests/other_test/test_simple.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/utils/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/utils/helpers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../PythonProject6/utils/logger.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/README.md" afterDir="false" />
+    <list default="true" id="6d6a679f-92dc-4c6b-a06e-215c1b7178eb" name="Changes" comment="Add 7.11.2025">
       <change afterPath="$PROJECT_DIR$/../module_3/activate.bat" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/logging.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/pytest.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/src/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/1_test_input.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/2_test_autor.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/3_test_filters_search.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/4_test_skillbox.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/5_test_chart.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_1.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_2.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_3.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_4.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/tests/conftest.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/.idea/module_3.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/.idea/module_3.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/1_test_input.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/1_test_input.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/2_test_autor.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/2_test_autor.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/3_test_filters_search.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/3_test_filters_search.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/4_test_skillbox.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/4_test_skillbox.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/5_test_chart.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/5_test_chart.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/browser.py" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/../module_3/tests/other_test/test_simple.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/environment.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/environment.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/pages/base_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/pages/base_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/pytest.ini" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/pytest.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/src/fixtures/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/src/fixtures/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/src/fixtures/browser.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/src/fixtures/browser.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/1_test_input.py" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/1_test_input.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/2_test_autor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/3_test_filters_search.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/4_test_skillbox.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/5_test_chart.py" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/5_test_chart.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_1.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_4.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_5.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/logging.ini" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/logging.ini" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../module_3/environment.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/environment.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_1.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_2.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_3.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_4.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_4.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_5.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_5.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_github.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_input.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_input1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_simple.py" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/tests/other_test/test_simple.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../module_3/test_simple.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -97,19 +68,23 @@
   &quot;keyToString&quot;: {
     &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python tests.Python tests for 1_test_input.TestInput.executor&quot;: &quot;Debug&quot;,
     &quot;Python tests.Python tests for other_test.test_simple.Testsimple.executor&quot;: &quot;Run&quot;,
     &quot;Python tests.Python tests for test_1.TestIssuesSearch.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for test_2.TestAuthor2.executor&quot;: &quot;Debug&quot;,
+    &quot;Python tests.Python tests for test_2.TestAuthor2.executor&quot;: &quot;Run&quot;,
     &quot;Python tests.Python tests for test_5.TestGitHub2.executor&quot;: &quot;Run&quot;,
     &quot;Python tests.Python tests for tests.other_test.test_simple.Testsi.executor&quot;: &quot;Debug&quot;,
     &quot;Python tests.Python tests for tests.other_test.test_simple.Testsimple.executor&quot;: &quot;Debug&quot;,
+    &quot;Python tests.Python tests in 1_test_input.py.executor&quot;: &quot;Run&quot;,
     &quot;Python tests.Python tests in test_1.py.executor&quot;: &quot;Run&quot;,
     &quot;Python tests.Python tests in test_simple.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.simple.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/Admin/PycharmProjects/python-autotests-basic/PythonProject6/utils&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
   }
 }</component>
@@ -122,17 +97,366 @@
       <recent name="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\tests" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests for test_1.TestIssuesSearch">
+  <component name="RunManager">
+    <configuration name=" 1_test_input" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/46tests/1_test_input.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="1" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/56tests/test_1.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="1simple" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/other_test/test_simple.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="2" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/56tests/test_2.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="2_test_autor" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/46tests/2_test_autor.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="3" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/56tests/test_3.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="3_test_filters_search" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/46tests/3_test_filters_search.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="4" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/56tests/test_4.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="4" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;C:\\Users\\Admin\\PycharmProjects\\python-autotests-basic\\PythonProject6\\tests\\5_6_tests\\test_4.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="4_test_skillbox" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/46tests/4_test_skillbox.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="5" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/56tests/test_5.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="5_test_chart" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/46tests/5_test_chart.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for 1_test_input.TestInput" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;1_test_input.TestInput&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
     <configuration name="Python tests for other_test.test_simple.Testsimple" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PythonProject6" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
       <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
-      <option name="IS_MODULE_SDK" value="true" />
+      <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
       <option name="_new_additionalArguments" value="&quot;&quot;" />
       <option name="_new_target" value="&quot;other_test.test_simple.Testsimple&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
@@ -144,10 +468,21 @@
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
       <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6" />
-      <option name="IS_MODULE_SDK" value="true" />
+      <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
       <option name="_new_additionalArguments" value="&quot;&quot;" />
       <option name="_new_target" value="&quot;test_1.TestIssuesSearch&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
@@ -168,21 +503,6 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for test_5.TestGitHub2" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="PythonProject6" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;test_5.TestGitHub2&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
     <configuration name="Python tests for tests.other_test.test_simple.Testsimple" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PythonProject6" />
       <option name="ENV_FILES" value="" />
@@ -198,13 +518,247 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="Python tests in test_1.py (1)" type="tests" factoryName="Autodetect" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\tests\5_6_tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;C:\\Users\\Admin\\PycharmProjects\\python-autotests-basic\\PythonProject6\\tests\\5_6_tests\\test_1.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_1.py" type="tests" factoryName="Autodetect" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/56tests/test_1.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_1.py" type="tests" factoryName="Autodetect" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests/56tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/56tests/test_1.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_2.py" type="tests" factoryName="Autodetect" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests/56tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/56tests/test_2.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_simple.py (1)" type="tests" factoryName="Autodetect" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\tests\other_test" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;C:\\Users\\Admin\\PycharmProjects\\python-autotests-basic\\PythonProject6\\tests\\other_test\\test_simple.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_simple.py" type="tests" factoryName="Autodetect" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;C:\\Users\\Admin\\PycharmProjects\\python-autotests-basic\\PythonProject6\\tests\\other_test\\test_simple.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_simple.py" type="tests" factoryName="Autodetect" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests/other_test" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;C:\\Users\\Admin\\PycharmProjects\\python-autotests-basic\\PythonProject6\\tests\\other_test\\test_simple.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="simple" type="tests" factoryName="Autodetect">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/../PythonProject6/tests/other_test/test_simple.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="simple" type="tests" factoryName="Autodetect" temporary="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;other_test.test_simple.Testsimple&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
         <item itemvalue="Python tests.Python tests for test_1.TestIssuesSearch" />
         <item itemvalue="Python tests.Python tests for other_test.test_simple.Testsimple" />
-        <item itemvalue="Python tests.Python tests for tests.other_test.test_simple.Testsimple" />
-        <item itemvalue="Python tests.Python tests for test_5.TestGitHub2" />
+        <item itemvalue="Python tests.Python tests for 1_test_input.TestInput" />
         <item itemvalue="Python tests.Python tests for test_2.TestAuthor2" />
+        <item itemvalue="Python tests.simple" />
       </list>
     </recent_temporary>
   </component>
@@ -223,7 +777,20 @@
       <option name="presentableId" value="Default" />
       <updated>1762419950867</updated>
     </task>
+    <task id="LOCAL-00001" summary="Add 7.11.2025">
+      <option name="closed" value="true" />
+      <created>1762508166805</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762508166805</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add 7.11.2025" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add 7.11.2025" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -231,7 +798,57 @@
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/../PythonProject6/tests/other_test/test_simple.py</url>
           <line>10</line>
-          <option name="timeStamp" value="1" />
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/56tests/test_1.py</url>
+          <line>45</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/46tests/5_test_chart.py</url>
+          <line>21</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/46tests/1_test_input.py</url>
+          <line>22</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/46tests/2_test_autor.py</url>
+          <line>21</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/46tests/3_test_filters_search.py</url>
+          <line>20</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/46tests/4_test_skillbox.py</url>
+          <line>28</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/56tests/test_2.py</url>
+          <line>38</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/56tests/test_3.py</url>
+          <line>31</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/56tests/test_4.py</url>
+          <line>58</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/56tests/test_5.py</url>
+          <line>46</line>
+          <option name="timeStamp" value="12" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

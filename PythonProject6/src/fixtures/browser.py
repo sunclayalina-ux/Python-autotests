@@ -16,19 +16,18 @@ def selenium(pytestconfig):
     selenium_url = pytestconfig.getini("selenium_url")
     headless = pytestconfig.getini("headless")
     logger.info(f'Подготовка браузера {browser_name}')
-    if browser_name == "chrome":
-        options = Options()
-        if headless == 'True':
-            options.add_argument("--headless")
-            options.add_argument('--start-maximized')
-            options.add_argument("--window-size=1920,1080")
-            options.add_argument("--disable-extensions")
-            options.set_capability('goog:loggingPrefs', {'performance': 'ALL'})
-            logger.info(f'Запуск браузера {browser_name} через Selenium Grid')
-            driver = Remote(
-            command_executor=selenium_url,
-            options=options
-            )
+    options = Options()
+    if headless == 'True':
+        options.add_argument("--headless")
+        options.add_argument('--start-maximized')
+        options.add_argument("--window-size=1920,1080")
+        options.add_argument("--disable-extensions")
+        options.set_capability('goog:loggingPrefs', {'performance': 'ALL'})
+    logger.info(f'Запуск браузера {browser_name} через Selenium Grid: {selenium_url}')
+    driver = Remote(
+    command_executor=selenium_url,
+    options=options
+    )
     logger.info(f'Браузер {browser_name} успешно запущен')
     yield driver
     logger.info("Завершение работы браузера")

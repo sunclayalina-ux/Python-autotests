@@ -8,11 +8,6 @@ from os import path
 from utils.logger import setup_logger
 
 
-#lof_file_path = path.join(path.dirname(path.abspath(__file__)), 'logging.ini')
-#logging.config.fileConfig(lof_file_path)
-#logger = setup_logger()
-
-
 @pytest.fixture(scope="session", autouse=True)
 def setup_logging():
     logger = setup_logger('test_session')
@@ -31,6 +26,14 @@ def pytest_runtest_makereport(item, call):
             logger.error(f"Тест {item.name} завершился с ошибкой")
         else:
             logger.info(f"Тест {item.name} выполнен успешно")
+
+
+#@pytest.fixture(autouse=True)
+#def log_test_start_end(request):
+    #logger = setup_logger('test_flow')
+    #logger.info(f"Начало теста: {request.node.name}")
+    #yield
+    #logger.info(f"Завершение теста: {request.node.name}")
 
 
 def pytest_addoption(parser):
