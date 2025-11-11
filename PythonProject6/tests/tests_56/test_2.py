@@ -8,7 +8,7 @@ from selenium.webdriver.common.action_chains import ActionChains
 from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
-
+import allure
 
 class TestAuthor2:
     def test_by_author(self, selenium):

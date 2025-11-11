@@ -8,12 +8,19 @@ from os import path
 from utils.logger import setup_logger
 
 
+@pytest.fixture
+def selenium():
+    driver = webdriver.Chrome()
+    yield driver
+    driver.quit()
+
+
 @pytest.fixture(scope="session", autouse=True)
 def setup_logging():
     logger = setup_logger('test_session')
-    logger.info("Начало сессии тестов")
+    logger.info("Начало теста")
     yield
-    logger.info("Завершение сессии тестов")
+    logger.info("Завершение теста")
 
 
 @pytest.hookimpl(tryfirst=True, hookwrapper=True)

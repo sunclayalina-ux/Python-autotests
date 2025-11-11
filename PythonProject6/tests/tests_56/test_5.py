@@ -9,7 +9,7 @@ from selenium.webdriver.common.action_chains import ActionChains
 from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
-
+import allure
 
 class TestGitHub2:
     def test_chart2(self, selenium):

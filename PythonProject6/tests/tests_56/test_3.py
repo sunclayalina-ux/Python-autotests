@@ -4,7 +4,7 @@ from selenium.webdriver.common.by import By
 from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
-
+import allure
 
 class Testfiltersearch3:
     def test_filters_search3(self, selenium):

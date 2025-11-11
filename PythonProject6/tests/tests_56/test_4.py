@@ -9,7 +9,7 @@ from selenium.webdriver.common.action_chains import ActionChains
 from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
-
+import allure
 
 class TestSkillbox2:
     def test_filter_skillbox2(self, selenium):
