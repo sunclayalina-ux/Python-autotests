@@ -1,6 +1,5 @@
 import pytest
 import logging
-#from requests import options
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from webdriver_manager.chrome import ChromeDriverManager

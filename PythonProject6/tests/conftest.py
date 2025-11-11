@@ -28,14 +28,6 @@ def pytest_runtest_makereport(item, call):
             logger.info(f"Тест {item.name} выполнен успешно")
 
 
-#@pytest.fixture(autouse=True)
-#def log_test_start_end(request):
-    #logger = setup_logger('test_flow')
-    #logger.info(f"Начало теста: {request.node.name}")
-    #yield
-    #logger.info(f"Завершение теста: {request.node.name}")
-
-
 def pytest_addoption(parser):
     parser.addini("selenium_url", "Selenium Hub url", default="http://localhost:4444/wd/hub")
     parser.addini("browser_name", "Browser name for tests", default="chrome")

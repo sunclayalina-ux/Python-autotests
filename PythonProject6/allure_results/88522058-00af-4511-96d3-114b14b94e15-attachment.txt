@@ -1,0 +1,3 @@
+[32mINFO    [0m test_session:conftest.py:14 Начало сессии тестов
+[32mINFO    [0m test_flow:conftest.py:32 Начало теста: test_search_title
+[32mINFO    [0m test_flow:conftest.py:34 Завершение теста: test_search_title

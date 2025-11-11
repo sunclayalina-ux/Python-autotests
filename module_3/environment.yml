@@ -14,3 +14,6 @@ dependencies:
       - python-dotenv
       - allure-pytest
       - chromedriver-binary
+      - flake8
+      - utils
+      - pytest-xdist

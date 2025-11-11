@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6d6a679f-92dc-4c6b-a06e-215c1b7178eb" name="Changes" comment="Add 7.11.2025">
+    <list default="true" id="6d6a679f-92dc-4c6b-a06e-215c1b7178eb" name="Changes" comment="Add 10.11.2025">
       <change afterPath="$PROJECT_DIR$/../module_3/activate.bat" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/2_test_autor.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/3_test_filters_search.py" afterDir="false" />
@@ -14,13 +14,8 @@
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_3.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_4.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../module_3/tests/other_test/test_simple.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/environment.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/environment.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/pages/base_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/pages/base_page.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/pytest.ini" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/pytest.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/.idea/PythonProject6.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/.idea/PythonProject6.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/src/fixtures/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/src/fixtures/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/src/fixtures/browser.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/src/fixtures/browser.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/1_test_input.py" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/1_test_input.py" afterDir="false" />
@@ -28,13 +23,8 @@
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/3_test_filters_search.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/4_test_skillbox.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/5_test_chart.py" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/5_test_chart.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_1.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_2.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_3.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_4.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_4.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/5_6_tests/test_5.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_5.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/conftest.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/logging.ini" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/logging.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/log.txt" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../module_3/environment.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/environment.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../module_3/test_simple.py" beforeDir="false" />
     </list>
@@ -64,30 +54,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python tests.Python tests for 1_test_input.TestInput.executor&quot;: &quot;Debug&quot;,
-    &quot;Python tests.Python tests for other_test.test_simple.Testsimple.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for test_1.TestIssuesSearch.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for test_2.TestAuthor2.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for test_5.TestGitHub2.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for tests.other_test.test_simple.Testsi.executor&quot;: &quot;Debug&quot;,
-    &quot;Python tests.Python tests for tests.other_test.test_simple.Testsimple.executor&quot;: &quot;Debug&quot;,
-    &quot;Python tests.Python tests in 1_test_input.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in test_1.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in test_simple.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.simple.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Admin/PycharmProjects/python-autotests-basic/PythonProject6/utils&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for 1_test_input.TestInput.executor": "Debug",
+    "Python tests.Python tests for other_test.test_simple.Testsimple.executor": "Run",
+    "Python tests.Python tests for test_1.TestIssuesSearch.executor": "Run",
+    "Python tests.Python tests for test_2.TestAuthor2.executor": "Run",
+    "Python tests.Python tests for test_5.TestGitHub2.executor": "Run",
+    "Python tests.Python tests for tests.other_test.test_simple.Testsi.executor": "Debug",
+    "Python tests.Python tests for tests.other_test.test_simple.Testsimple.executor": "Debug",
+    "Python tests.Python tests in 1_test_input.py.executor": "Run",
+    "Python tests.Python tests in test_1.py.executor": "Run",
+    "Python tests.Python tests in test_simple.py.executor": "Run",
+    "Python tests.simple.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Admin/PycharmProjects/python-autotests-basic/PythonProject6/utils",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\utils" />
@@ -755,9 +745,9 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python tests.Python tests for test_1.TestIssuesSearch" />
+        <item itemvalue="Python tests.Python tests for test_2.TestAuthor2" />
         <item itemvalue="Python tests.Python tests for other_test.test_simple.Testsimple" />
         <item itemvalue="Python tests.Python tests for 1_test_input.TestInput" />
-        <item itemvalue="Python tests.Python tests for test_2.TestAuthor2" />
         <item itemvalue="Python tests.simple" />
       </list>
     </recent_temporary>
@@ -785,12 +775,21 @@
       <option name="project" value="LOCAL" />
       <updated>1762508166805</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Add 10.11.2025">
+      <option name="closed" value="true" />
+      <created>1762797721378</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1762797721378</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add 7.11.2025" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add 7.11.2025" />
+    <MESSAGE value="Add 10.11.2025" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add 10.11.2025" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
