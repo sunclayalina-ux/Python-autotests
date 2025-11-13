@@ -8,6 +8,10 @@ from selenium.webdriver.common.action_chains import ActionChains
 from selenium.webdriver.chrome.service import Service
 from webdriver_manager.chrome import ChromeDriverManager
 import allure
+import logging
+
+
+logger = logging.getLogger(__name__)
 
 
 @allure.suite("Тестирование поиска задач на GitHub")

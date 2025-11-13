@@ -5,6 +5,11 @@ from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
 import allure
+import logging
+
+
+logger = logging.getLogger(__name__)
+
 
 class Testfiltersearch3:
     def test_filters_search3(self, selenium):

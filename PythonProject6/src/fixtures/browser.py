@@ -1,6 +1,6 @@
 import pytest
 import logging
-from selenium import webdriver
+import selenium
 from selenium.webdriver.chrome.service import Service
 from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver import Remote

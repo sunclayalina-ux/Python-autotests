@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6d6a679f-92dc-4c6b-a06e-215c1b7178eb" name="Changes" comment="Add 11.11.2025">
+    <list default="true" id="6d6a679f-92dc-4c6b-a06e-215c1b7178eb" name="Changes" comment="Add last 11.11.2025">
       <change afterPath="$PROJECT_DIR$/../module_3/activate.bat" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/2_test_autor.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/3_test_filters_search.py" afterDir="false" />
@@ -15,21 +15,41 @@
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_4.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../module_3/tests/5_6_tests/test_5.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/.idea/PythonProject6.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/.idea/PythonProject6.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/05748fc0-56c0-4b42-92a6-c8aa36a4ee69-container.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/0ca6e9c0-3230-4e20-9d2e-55fa66725544-container.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/0d083c16-054e-43dc-8a31-80ef4e792490-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/13bc7984-ca04-4ddf-815d-aed4edd48ffb-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/14859218-3807-4b41-80e6-a7b4f3e84762-container.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/1f4b37ee-c97c-4950-9283-a57db6c96f9d-attachment.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/3ab2b945-fdaa-4370-a6f1-dc87a42cf595-attachment.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/40734046-5f7f-47a4-ba13-34b4c9a6fc87-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/524d172e-d74e-4bdf-886d-d02c7b3ee45f-container.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/88522058-00af-4511-96d3-114b14b94e15-attachment.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/8fac9ef3-c4c3-4143-bc7c-d59b104dfbae-attachment.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/b623e6c2-3a48-4fbf-83f2-54e1fee0202c-attachment.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/bc8d4d76-7ce8-4c47-bee6-afabc97c830e-container.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/c09c4821-45c1-4ec4-be04-4b814264e895-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/c89a5662-fe3d-4420-b816-1afcab03bf1e-attachment.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/eb29926b-baac-4129-9d6a-bade681a25b6-container.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/ef8c76b7-97e2-4e42-8d5c-71bd3d4c38da-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/f4367ebf-142a-497d-b1c1-bafb6b06e719-container.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/allure_results/f62de59c-16a1-47a4-ad96-97c2704ac70b-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/logs/test_report.log" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/logs/test_report.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/logs/test_session.log" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/logs/test_session.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/pytest.ini" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/pytest.ini" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/src/fixtures/browser.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/src/fixtures/browser.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/1_test_input.py" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/1_test_input.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/2_test_autor.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/3_test_filters_search.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/4_test_skillbox.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/4_6_tests/5_test_chart.py" beforeDir="false" afterPath="$PROJECT_DIR$/../module_3/tests/4_6_tests/5_test_chart.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_1.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_2.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_3.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_4.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_4.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/56tests/test_5.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_5.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/conftest.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/other_test/test_simple.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/test_other/test_simple.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../module_3/test_simple.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/test_other/test_simple.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/test_other/test_simple.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_1.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_4.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_5.py" beforeDir="false" afterPath="$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_5.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,36 +77,37 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python tests.Python tests for 1_test_input.TestInput.executor": "Debug",
-    "Python tests.Python tests for other_test.test_simple.Testsimple.executor": "Run",
-    "Python tests.Python tests for test_1.TestIssuesSearch.executor": "Debug",
-    "Python tests.Python tests for test_2.TestAuthor2.executor": "Run",
-    "Python tests.Python tests for test_5.TestGitHub2.executor": "Run",
-    "Python tests.Python tests for test_other.test_simple.Testsimple.executor": "Run",
-    "Python tests.Python tests for tests.other_test.test_simple.Testsi.executor": "Debug",
-    "Python tests.Python tests for tests.other_test.test_simple.Testsimple.executor": "Debug",
-    "Python tests.Python tests for tests_56.test_1.TestIssuesSearch.executor": "Run",
-    "Python tests.Python tests for tests_56.test_2.TestAuthor2.executor": "Run",
-    "Python tests.Python tests for tests_56.test_3.Testfiltersearch3.executor": "Run",
-    "Python tests.Python tests for tests_56.test_4.TestSkillbox2.executor": "Run",
-    "Python tests.Python tests for tests_56.test_5.TestGitHub2.executor": "Run",
-    "Python tests.Python tests in 1_test_input.py.executor": "Run",
-    "Python tests.Python tests in test_1.py.executor": "Run",
-    "Python tests.Python tests in test_simple.py.executor": "Run",
-    "Python tests.simple.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/Admin/PycharmProjects/python-autotests-basic/PythonProject6/utils",
-    "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python tests.Python tests for 1_test_input.TestInput.executor&quot;: &quot;Debug&quot;,
+    &quot;Python tests.Python tests for other_test.test_simple.Testsimple.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_1.TestIssuesSearch.executor&quot;: &quot;Debug&quot;,
+    &quot;Python tests.Python tests for test_2.TestAuthor2.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_5.TestGitHub2.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_other.test_simple.TestSimple.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_other.test_simple.Testsimple.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.other_test.test_simple.Testsi.executor&quot;: &quot;Debug&quot;,
+    &quot;Python tests.Python tests for tests.other_test.test_simple.Testsimple.executor&quot;: &quot;Debug&quot;,
+    &quot;Python tests.Python tests for tests_56.test_1.TestIssuesSearch.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests_56.test_2.TestAuthor2.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests_56.test_3.Testfiltersearch3.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests_56.test_4.TestSkillbox2.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests_56.test_5.TestGitHub2.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in 1_test_input.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_1.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_simple.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.simple.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Admin/PycharmProjects/python-autotests-basic/PythonProject6/utils&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\utils" />
@@ -97,7 +118,7 @@
       <recent name="C:\Users\Admin\PycharmProjects\python-autotests-basic\PythonProject6\tests" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests for tests_56.test_5.TestGitHub2">
+  <component name="RunManager" selected="Python tests.Python tests for test_other.test_simple.TestSimple">
     <configuration name="1" type="tests" factoryName="Autodetect">
       <module name="PythonProject6" />
       <option name="ENV_FILES" value="" />
@@ -280,6 +301,31 @@
       <option name="_new_targetType" value="&quot;PATH&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="Python tests for test_other.test_simple.TestSimple" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_other.test_simple.TestSimple&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
     <configuration name="Python tests for tests_56.test_1.TestIssuesSearch" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PythonProject6" />
       <option name="ENV_FILES" value="" />
@@ -307,21 +353,6 @@
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
       <option name="_new_target" value="&quot;tests_56.test_2.TestAuthor2&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Python tests for tests_56.test_3.Testfiltersearch3" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="PythonProject6" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../PythonProject6/tests" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests_56.test_3.Testfiltersearch3&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
@@ -511,6 +542,34 @@
       <option name="_new_targetType" value="&quot;PATH&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="pytest in PyCharm Community Edition 2025.2.1" type="tests" factoryName="py.test" nameIsGenerated="true">
+      <module name="PythonProject6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="skillbox_6" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--alluredir\u003dallure-results&quot;" />
+      <option name="_new_target" value="&quot;&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
     <configuration name="simple" type="tests" factoryName="Autodetect">
       <module name="PythonProject6" />
       <option name="ENV_FILES" value="" />
@@ -564,6 +623,7 @@
       <method v="2" />
     </configuration>
     <list>
+      <item itemvalue="Python tests.pytest in PyCharm Community Edition 2025.2.1" />
       <item itemvalue="Python tests.1" />
       <item itemvalue="Python tests.1simple" />
       <item itemvalue="Python tests.2" />
@@ -575,18 +635,18 @@
       <item itemvalue="Python tests.Python tests in test_simple.py" />
       <item itemvalue="Python tests.simple" />
       <item itemvalue="Python tests.Python tests for tests_56.test_1.TestIssuesSearch" />
+      <item itemvalue="Python tests.Python tests for test_other.test_simple.TestSimple" />
       <item itemvalue="Python tests.Python tests for tests_56.test_2.TestAuthor2" />
-      <item itemvalue="Python tests.Python tests for tests_56.test_3.Testfiltersearch3" />
       <item itemvalue="Python tests.Python tests for tests_56.test_4.TestSkillbox2" />
       <item itemvalue="Python tests.Python tests for tests_56.test_5.TestGitHub2" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Python tests.Python tests for tests_56.test_5.TestGitHub2" />
-        <item itemvalue="Python tests.Python tests for tests_56.test_4.TestSkillbox2" />
-        <item itemvalue="Python tests.Python tests for tests_56.test_3.Testfiltersearch3" />
+        <item itemvalue="Python tests.Python tests for test_other.test_simple.TestSimple" />
         <item itemvalue="Python tests.Python tests for tests_56.test_2.TestAuthor2" />
+        <item itemvalue="Python tests.Python tests for tests_56.test_4.TestSkillbox2" />
         <item itemvalue="Python tests.Python tests for tests_56.test_1.TestIssuesSearch" />
+        <item itemvalue="Python tests.Python tests for tests_56.test_5.TestGitHub2" />
       </list>
     </recent_temporary>
   </component>
@@ -629,26 +689,30 @@
       <option name="project" value="LOCAL" />
       <updated>1762857485995</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Add last 11.11.2025">
+      <option name="closed" value="true" />
+      <created>1762869885044</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1762869885044</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add 7.11.2025" />
     <MESSAGE value="Add 10.11.2025" />
     <MESSAGE value="Add 11.11.2025" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add 11.11.2025" />
+    <MESSAGE value="Add last 11.11.2025" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add last 11.11.2025" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/../PythonProject6/tests/test_other/test_simple.py</url>
-          <line>12</line>
-          <option name="timeStamp" value="2" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_1.py</url>
-          <line>45</line>
+          <line>49</line>
           <option name="timeStamp" value="3" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
@@ -678,23 +742,28 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_2.py</url>
-          <line>38</line>
+          <line>43</line>
           <option name="timeStamp" value="9" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_3.py</url>
-          <line>31</line>
+          <line>36</line>
           <option name="timeStamp" value="10" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_4.py</url>
-          <line>58</line>
+          <line>65</line>
           <option name="timeStamp" value="11" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/../PythonProject6/tests/tests_56/test_5.py</url>
-          <line>46</line>
+          <line>51</line>
           <option name="timeStamp" value="12" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../PythonProject6/tests/test_other/test_simple.py</url>
+          <line>29</line>
+          <option name="timeStamp" value="13" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

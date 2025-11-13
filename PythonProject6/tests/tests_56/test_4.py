@@ -10,11 +10,18 @@ from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
 import allure
+import logging
+
+
+logger = logging.getLogger(__name__)
+
 
 class TestSkillbox2:
     def test_filter_skillbox2(self, selenium):
         selenium.get("https://skillbox.ru/code/")
-        selenium.find_element(By.XPATH, "//label[contains(., 'Профессия')]").click()
+        time.sleep(5)
+        selenium.find_element(By.CSS_SELECTOR, "label[value='profession'] span[class='ui-radio-field__value']").click()
+        time.sleep(5)
         left_slider = selenium.find_element(By.XPATH, "(//div[@role='slider'])[1]")
         actions = ActionChains(selenium)
         actions.drag_and_drop_by_offset(left_slider, 100, 0).perform()

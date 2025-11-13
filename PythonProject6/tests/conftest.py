@@ -1,7 +1,6 @@
 import pytest
 import logging
 from selenium import webdriver
-#import utils.logger
 import logging.config
 from os import path
 #from tests.conftest import setup_logger
@@ -18,7 +17,7 @@ def selenium():
 @pytest.fixture(scope="session", autouse=True)
 def setup_logging():
     logger = setup_logger('test_session')
-    logger.info("Начало теста")
+    logger.info("Начало тест")
     yield
     logger.info("Завершение теста")
 

@@ -10,6 +10,11 @@ from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 import time
 import allure
+import logging
+
+
+logger = logging.getLogger(__name__)
+
 
 class TestGitHub2:
     def test_chart2(self, selenium):
