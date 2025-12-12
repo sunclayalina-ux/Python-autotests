@@ -1,3 +1,0 @@
-[32mINFO    [0m test_flow:conftest.py:32 Начало теста: test_simlpe
-[32mINFO    [0m test_flow:conftest.py:34 Завершение теста: test_simlpe
-[32mINFO    [0m test_session:conftest.py:16 Завершение сессии тестов

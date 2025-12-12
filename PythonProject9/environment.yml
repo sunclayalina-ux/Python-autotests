@@ -1,0 +1,20 @@
+name: Skillbox9
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python
+  - requests
+  - playwright
+  - pip
+  - pip:
+      - pytest
+      - pytest-html
+      - requests
+      - python-dotenv
+      - allure-pytest
+      - flake8
+      - utils
+      - pytest-xdist
+      - pytest-playwright
+      - allure-python-commons
