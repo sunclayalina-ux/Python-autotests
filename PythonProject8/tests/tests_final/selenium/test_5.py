@@ -33,10 +33,10 @@ class Test5:
         
         """)
     def test_view_and_edit_cart1(self, main_page, cart_page):
-        main_page.hover_pizza_card(0)
-        main_page.add_pizza_to_cart(0)
-        main_page.hover_pizza_card(1)
-        main_page.add_pizza_to_cart(1)
+        main_page.hover_pizza_card(2)
+        main_page.add_pizza_to_cart(2)
+        main_page.hover_pizza_card2(3)
+        main_page.add_pizza_to_cart(3)
         main_page.go_to_cart()
         items_count = cart_page.get_items_count()
         assert items_count >= 2, f"В корзине меньше 2 товаров: {items_count}"

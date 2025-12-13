@@ -30,14 +30,15 @@ class Test1:
         """)
 
     def test_add_pizza_from_slider(self, main_page):
-        main_page.hover_pizza_card(2)
-        assert main_page.is_add_to_cart_visible(2)
+        #main_page.debug_find_pizzas
+        main_page.hover_pizza_by_id(421)
+        assert main_page.is_add_to_cart_visible()
         initial_total = main_page.get_cart_total()
         print(f"Начальная сумма: {initial_total}")
 
-        main_page.add_pizza_to_cart(2)
+        main_page.add_pizza_to_cart()
 
-        time.sleep(5)
+        time.sleep(3)
         new_total = main_page.get_cart_total()
         print(f"Новая сумма: {new_total}")
         assert new_total > initial_total, f"Сумма корзины не увеличилась: {new_total} <= {initial_total}"

@@ -46,5 +46,3 @@ class Test11:
         assert confirm_page.get_billing_address(), "Не отображается адрес доставки"
         assert confirm_page.get_payment_method(), "Не отображается способ оплаты"
         pass
-
-

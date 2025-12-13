@@ -28,32 +28,23 @@ class BasePage:
         self.selenium.get(full_url)
 
     @allure.step("Поиск элемента")
-    def find_element(self, by: By, value: str, timeout=None):
+    def find_element(self, by: By, value: str, timeout=10):
         self.logger.debug(f"Поиск элемента: {by} = {value}")
-        if timeout is not None:
-            wait = WebDriverWait(self.selenium, timeout)
-        else:
-            wait =self.wait
+        try:
+            return self.wait.until(EC.presence_of_element_located((by, value)))
+        except TimeoutException:
             self.logger.error(f"Элемент не найден: {by} = {value}")
-        return self.wait.until(EC.presence_of_all_elements_located((by, value)))
-
-        #try:
-            #wait = WebDriverWait(self.selenium, timeout)
-            #return self.wait.until(EC.presence_of_element_located((by, value)))
-        #except TimeoutException:
-        #self.logger.error(f"Элемент не найден: {by} = {value}")
-        #return []
+        return []
 
 
     @allure.step("Поиск нескольких элементов")
-    def find_elements(self, by: By, value, timeout=None):
+    def find_elements(self, by: By, value: str):
         self.logger.debug(f"Поиск нескольких элементов: {by} = {value}")
-        if timeout is not None:
-            wait = WebDriverWait(self.selenium, timeout)
-        else:
-            wait =self.wait
+        try:
+            return self.wait.until(EC.presence_of_all_elements_located((by, value)))
+        except TimeoutException:
             self.logger.error(f"Элементы не найдены: {by} = {value}")
-        return self.wait.until(EC.presence_of_all_elements_located((by, value)))
+        return []
 
 
     @allure.step("Клик по элементу")
