@@ -29,17 +29,22 @@ class Test1:
         4. Проверить, что сумма корзины увеличилась на стоимость добавленной пиццы
         """)
 
+
+
     def test_add_pizza_from_slider(self, main_page):
-        #main_page.debug_find_pizzas
-        main_page.hover_pizza_by_id(421)
+        main_page.hover_pizza_card(2)
         assert main_page.is_add_to_cart_visible()
         initial_total = main_page.get_cart_total()
         print(f"Начальная сумма: {initial_total}")
 
-        main_page.add_pizza_to_cart()
+        main_page.add_pizza_to_cart(2)
+        # Удаляем проблемную строку
+        # WebDriverWait(timeout=10) # <-- ЭТУ СТРОКУ НУЖНО УДАЛИТЬ
 
-        time.sleep(3)
+        # Можно добавить явное ожидание обновления суммы, если нужно
+        wait = WebDriverWait(main_page.selenium, 10)
+        wait.until(lambda d: main_page.get_cart_total() > initial_total)
+
         new_total = main_page.get_cart_total()
         print(f"Новая сумма: {new_total}")
         assert new_total > initial_total, f"Сумма корзины не увеличилась: {new_total} <= {initial_total}"
-        pass

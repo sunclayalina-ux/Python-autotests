@@ -1,6 +1,6 @@
 from selenium.webdriver.common.by import By
 from pages.base_page import BasePage
-
+import allure
 
 class CartPage(BasePage):
     CART_ITEMS = (By.CSS_SELECTOR, "tbody tr:nth-child(1) td:nth-child(3) a:nth-child(1)")

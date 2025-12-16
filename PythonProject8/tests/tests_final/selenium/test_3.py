@@ -20,9 +20,9 @@ class Test3:
         4. Проверить изменение цены
         """)
 
-    def test_add_pizza_with_cheese(self, main_page, pizza_page, selenium):
-        main_page.hover_pizza_card(0)
-        main_page.click_pizza_image(0)
+    def test_add_pizza_with_cheese(self, main_page, pizza_page):
+        main_page.hover_pizza_card(2)
+        main_page.click_pizza_image(2)
         time.sleep(2)
 
         initial_total2 = main_page.get_cart_total()
@@ -33,7 +33,7 @@ class Test3:
         all_options = pizza_page.get_all_border_options()
         print(f"Доступные опции: {all_options}")
         pizza_page.select_cheese_border()
-        time.sleep(5)
+        time.sleep(2)
 
         new_price = pizza_page.get_pizza_price()
         print(f"Новая цена пиццы: {new_price}")

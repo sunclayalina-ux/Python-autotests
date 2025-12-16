@@ -7,10 +7,8 @@ from selenium.webdriver.common.action_chains import ActionChains
 from selenium.webdriver.common.by import By
 from selenium.common.exceptions import TimeoutException, NoSuchElementException
 from utils.logger import setup_logger
-from selenium.webdriver.common.keys import Keys
 from selenium import webdriver
-from webdriver_manager.chrome import ChromeDriverManager
-from selenium.webdriver.chrome.service import Service
+
 
 
 class BasePage:
@@ -31,20 +29,23 @@ class BasePage:
     def find_element(self, by: By, value: str, timeout=10):
         self.logger.debug(f"Поиск элемента: {by} = {value}")
         try:
-            return self.wait.until(EC.presence_of_element_located((by, value)))
+            return WebDriverWait(self.selenium, timeout).until(
+                EC.presence_of_element_located((by, value))
+            )
         except TimeoutException:
             self.logger.error(f"Элемент не найден: {by} = {value}")
-        return []
+            raise
 
 
     @allure.step("Поиск нескольких элементов")
-    def find_elements(self, by: By, value: str):
+    def find_elements(self, by: By, value: str, timeout=10):
         self.logger.debug(f"Поиск нескольких элементов: {by} = {value}")
         try:
-            return self.wait.until(EC.presence_of_all_elements_located((by, value)))
+            return self.WebDriverWait(self.selenium, 10).until(
+                EC.presence_of_all_elements_located((by, value)))
         except TimeoutException:
             self.logger.error(f"Элементы не найдены: {by} = {value}")
-        return []
+            raise
 
 
     @allure.step("Клик по элементу")
@@ -126,3 +127,14 @@ class BasePage:
     def scroll_to_element(self, by: By, value: str):
         element = self.find_element(by, value)
         self.selenium.execute_script("arguments[0].scrollIntoView(true);", element)
+
+
+    def wait_for_element(self, by, value, timeout=10, condition="visible"):
+        conditions = {
+        "visible": EC.visibility_of_element_located,
+        "clickable": EC.element_to_be_clickable,
+        "present": EC.presence_of_element_located
+        }
+        return WebDriverWait(self.driver, timeout).until(
+        conditions[condition]((by, value))
+        )

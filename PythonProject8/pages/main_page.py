@@ -1,8 +1,9 @@
 import ec
 from selenium.webdriver.chrome.webdriver import WebDriver
 from selenium.webdriver.common.by import By
+from selenium.webdriver.remote.webelement import WebElement
 from pages.base_page import BasePage
-import pytest
+#import pytest
 from selenium import webdriver
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import WebDriverWait
@@ -19,7 +20,7 @@ import time
 
 class MainPage(BasePage):
     #PIZZA_CARD = (By.CSS_SELECTOR, '[data-product_id="425"]')
-    PIZZA_CARD2 = (By.XPATH, "//li[contains(@class,'slick-slide slick-active')]//a[contains(@title,'Пицца «Ветчина и грибы»')]//img[contains(@class,'attachment-shop_catalog size-shop_catalog wp-post-image')]")
+    PIZZA_CARD2 = (By.XPATH, "//li[contains(@class,'slick-slide slick-active')]//a[@title='Пицца «Ветчина и грибы»']//img[@class='attachment-shop_catalog size-shop_catalog wp-post-image']")
     PIZZA_CARD = (By.XPATH, "//li[contains(@class,'slick-slide slick-active')]//a[@title='Пицца «Рай»']//img[@class='attachment-shop_catalog size-shop_catalog wp-post-image']")
     #PIZZA_CARD = (By.CSS_SELECTOR, ".pizza-slider .product-card")
     # //*[@id="accesspress_store_product-5"]
@@ -62,7 +63,6 @@ class MainPage(BasePage):
     # SLIDER_PREV = (By.CSS_SELECTOR, ".slider-prev")
     # my_account_btn = "#menu-item-30 > a"
     # bonus_program_btn = "li[id='menu-item-363'] a")
-
     PAGE_URL = PIZZERIA_URL = "https://pizzeria.skillbox.cc/"
     FIRST_PIZZA_ADD_BUTTON = (By.XPATH, "(//a[@data-product_id='421'])[2]")
     SECOND_PIZZA_ADD_BUTTON = (By.XPATH, "(//a[@data-product_id='419'])[2]")
@@ -77,24 +77,7 @@ class MainPage(BasePage):
 
     def __init__(self, selenium: WebDriver):
         super().__init__(selenium)
-        self.driver = None
-
-    def debug_find_pizzas(self):
-            """Метод для отладки - найти все возможные пиццы"""
-            # Попробуем разные селекторы
-            selectors = ["[data-product_id]", "(//a[@data-product_id='421'])[2]",
-                         "Рай", '[data-product_id="425"]',
-                         "#accesspress_store_product-5 > ul > div > div > li:nth-child(7) > div > a:nth-child(1)",
-                         '[data-product_id="421"].add_to_cart_button', ".pizza-slider .product-card",
-                         "//li[contains(@class,'slick-slide slick-active')]//a[contains(@title,'Пицца «Рай»')]//img[contains(@class,'attachment-shop_catalog size-shop_catalog wp-post-image')]"
-            ]
-
-            for selector in selectors:
-                elements = self.find_elements(By.CSS_SELECTOR, selector)
-            print(f"Селектор '{selector}': найдено {len(elements)} элементов")
-            if elements:
-                for i, el in enumerate(elements[:3]):  # первые 3 элемента
-                    print(f" {i}: {el.get_attribute('outerHTML')[:100]}...")
+        self.selenium_driver = None
 
     def hover_pizza_by_id(self, product_id):
         locator = (By.CSS_SELECTOR, f"[data-product_id='{product_id}']")
@@ -105,14 +88,12 @@ class MainPage(BasePage):
 
     def hover_pizza_card(self, index):
         element = self.find_element(*self.PIZZA_CARD)
-        if index < len(element):
-            self.hover(*self.PIZZA_CARD)
+        self.hover(*self.PIZZA_CARD)
 
 
     def hover_pizza_card2(self, index):
-        element = self.find_element(*self.PIZZA_CARD2)
-        if index < len(element):
-            self.hover(*self.PIZZA_CARD2)
+        element2 = self.find_element(*self.PIZZA_CARD2)
+        self.hover(*self.PIZZA_CARD2)
 
     @allure.step("Добавление первой пиццы в корзину")
     def add_first_pizza_to_cart(self, selenium, logger=None):
@@ -120,12 +101,9 @@ class MainPage(BasePage):
             ec.presence_of_element_located(self.FIRST_PIZZA_ADD_BUTTON)
         )
         actions = ActionChains(self.selenium)
-        time.sleep(2)
+
         actions.move_to_element(add_button).click().perform()
         logger.info("Первая пицца добавлена в корзину.")
-        time.sleep(2)
-
-
 
 
     def hover_any_pizza_card(self):
@@ -136,30 +114,26 @@ class MainPage(BasePage):
 
 #######
 
-    def is_add_to_cart_visible(self, index: int = 0) -> bool:
-        elements = self.find_elements(*self.ADD_TO_CART_BTN)
-        time.sleep(10)
-        return WebDriverWait(self.driver, 10).until(
+    def is_add_to_cart_visible(self, index: int = 0) -> WebElement:
+        element = self.find_element(*self.ADD_TO_CART_BTN)
+        #time.sleep(10)
+        return WebDriverWait(self.selenium, 10).until(
         EC.visibility_of_element_located(self.ADD_TO_CART_BTN)
         )
 
 
-    #def add_pizza_to_cart(self, index: int = 0):
-        #element = self.find_element(*self.ADD_TO_CART_BTN)
-        #element.click()
-
-    def add_pizza_to_cart(self, index: int = 0):
-        add_to_cart_buttons = self.find_elements(*self.ADD_TO_CART_BTN)  # Возвращает список
-        if index < len(add_to_cart_buttons):
-            add_to_cart_buttons[index].click()
-        else:
-            raise IndexError(f"Индекс {index} выходит за пределы списка кнопок (всего {len(add_to_cart_buttons)})")
+    def add_pizza_to_cart(self, index):
+        add_to_cart_buttons = self.find_element(*self.ADD_TO_CART_BTN).click()
+        #if index = add_to_cart_buttons[index].click()
+        #if index < len(add_to_cart_buttons):
+            #
+        #else:
+            #raise IndexError(f"Индекс {index} выходит за пределы списка кнопок (всего {len(add_to_cart_buttons)})")
 
 
-    def click_pizza_image(self, index: int = 0):
-        elements = self.find_elements(*self.PIZZA_IMAGE)
-        if index < len(elements):
-            elements[index].click()
+    def click_pizza_image(self, index: int = 2):
+        element = self.find_element(*self.PIZZA_IMAGE)
+        element[index].click()
 
 
     def click_pizza_image2(self, index: int = 0):
@@ -168,12 +142,15 @@ class MainPage(BasePage):
             elements[index].click()
 
 
-    def get_cart_total(self) -> float:
+    def get_cart_total(self, selenium):
         try:
-            total_text = self.get_text(*self.CART_COUNTER)
-            return parse_price(total_text)
+            WebDriverWait(self.selenium, 10).until(
+                lambda driver: selenium.find_element(*self.CART_TOTAL).text != "0.00"
+            )
         except:
-            return 0.0
+            pass  # Игнорируем, если сумма уже не 0.00
+        total_text = self.selenium.find_element(*self.CART_TOTAL).text
+        return parse_price(total_text)
 
 
     def navigate_slider_next(self):

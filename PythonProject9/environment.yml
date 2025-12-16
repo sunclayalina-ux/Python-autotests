@@ -1,20 +1,19 @@
 name: Skillbox9
 channels:
   - conda-forge
-  - defaults
 dependencies:
   - python
   - requests
-  - playwright
   - pip
   - pip:
+      - selenium
+      - webdriver-manager
       - pytest
       - pytest-html
       - requests
       - python-dotenv
       - allure-pytest
+      - chromedriver-binary
       - flake8
-      - utils
-      - pytest-xdist
-      - pytest-playwright
+      - playwright
       - allure-python-commons

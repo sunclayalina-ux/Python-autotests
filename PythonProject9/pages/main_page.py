@@ -1,58 +1,102 @@
-from pages.base_page import BasePage
-from playwright.sync_api import Page, expect
-import pytest
+import logging
+import time
+import allure
+from selenium.webdriver import ActionChains
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support import expected_conditions as ec
+from selenium.webdriver.support.select import Select
+from base.base_page import BasePage
+from configuration.links import Links
 
 
-@pytest.fixture()
+logger = logging.getLogger(__name__)
+
+
 class MainPage(BasePage):
-    def __init__(self, page: Page):
-        super().__init__(page)
-        self.pizza_card = "https://pizzeria.skillbox.cc/product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/"
-        self.add_to_cart_btn = "#accesspress_store_product-5 > ul > div > div > li:nth-child(5) > div > a.button.product_type_simple.add_to_cart_button.ajax_add_to_cart"
-        self.pizza_image = "#accesspress_store_product-5 > ul > div > div > li:nth-child(5) > div > a:nth-child(1)"
-        self.cart_counter = ".cart-contents"
+    PAGE_URL = Links.PIZZERIA_URL
+    FIRST_PIZZA_ADD_BUTTON = ("xpath", "(//a[@data-product_id='423'])[2]")
+    SECOND_PIZZA_ADD_BUTTON = ("xpath", "(//a[@data-product_id='425'])[2]")
+    LEFT_SLIDER_BUTTON = ("xpath", "(//a[@aria-label='previous'])")
+    RIGHT_SLIDER_BUTTON = ("xpath", "(//a[@aria-label='next'])")
+    PIZZA_INFO = ("xpath", "(//img[contains(@src, 'pexels-natasha-filippovskaya')])[2]")
+    BROAD_SELECT = ("id", "board_pack")
+    ADD_TO_CART_BUTTON = (By.XPATH, "//button[@name='add-to-cart']")
 
-        self.cart_total = "tr[class='order-total'] bdi:nth-child(1)"
+    @allure.step("Проверка заголовка страницы")
+    def is_title_correct(self):
+        assert BasePage.get_page_title(self) == "Pizzeria — Пиццерия"
+        logger.info("Проверка заголовка страницы выполнена.")
 
-        self.slider_next = "a[aria-label='next']"
-        self.slider_prev = "a[aria-label='previous']"
+    @allure.step("Добавление первой пиццы в корзину")
+    def add_first_pizza_to_cart(self):
+        add_button = self.wait.until(
+            ec.presence_of_element_located(self.FIRST_PIZZA_ADD_BUTTON)
+        )
+        actions = ActionChains(self.driver)
+        time.sleep(2)
+        actions.move_to_element(add_button).click().perform()
+        logger.info("Первая пицца добавлена в корзину.")
+        time.sleep(2)
 
-        self.my_account_btn = "#menu-item-30 > a"
-        self.bonus_program_btn = "li[id='menu-item-363'] a"
+    @allure.step("Добавление второй пиццы в корзину")
+    def add_second_pizza_to_cart(self):
+        add_button = self.wait.until(
+            ec.presence_of_element_located(self.SECOND_PIZZA_ADD_BUTTON)
+        )
+        actions = ActionChains(self.driver)
+        actions.move_to_element(add_button).click().perform()
+        logger.info("Вторая пицца добавлена в корзину.")
 
+    @allure.step("Перемещение слайдера влево")
+    def left_slider_click(self):
+        logger.info("Ожидание появления элемента для слайдера влево.")
+        left_slider = self.wait.until(
+            ec.visibility_of_element_located(self.LEFT_SLIDER_BUTTON)
+        )
+        logger.info("Кнопка слайдера влево найдена, выполнение клика.")
+        actions = ActionChains(self.driver)
+        actions.move_to_element(left_slider).click().perform()
+        logger.info("Клик по слайдеру влево выполнен.")
 
-    def hover_pizza_card(self, index: int = 0):
-        self.hover(f"{self.pizza_card}:nth-child({index + 1})")
+    @allure.step("Перемещение слайдера вправо")
+    def right_slider_click(self):
+        logger.info("Ожидание появления элемента для слайдера вправо.")
+        right_slider = self.wait.until(
+            ec.presence_of_element_located(self.RIGHT_SLIDER_BUTTON)
+        )
+        logger.info("Кнопка слайдера вправо найдена, выполнение клика.")
+        actions = ActionChains(self.driver)
+        actions.move_to_element(right_slider).click().perform()
+        logger.info("Клик по слайдеру вправо выполнен.")
 
+    @allure.step("Просмотр информации о пицце")
+    def pizza_info(self):
+        logger.info("Ожидание появления элемента пиццы.")
+        self.wait.until(ec.visibility_of_element_located(self.PIZZA_INFO)).click()
+        logger.info("Пицца найдена, выполнение клика.")
 
-    def is_add_to_cart_visible(self, index: int = 0) -> bool:
-        return self.page.is_visible(f"{self.pizza_card}:nth-child({index + 1}) {self.add_to_cart_btn}")
+    def broad_pack_search(self, broad_name: str):
+        with allure.step(f"Поиск бортика {broad_name}"):
+            logger.info("Ожидание появления элемента с выбором бортика.")
 
+            board_pack_element = self.wait.until(
+                ec.visibility_of_element_located(self.BROAD_SELECT)
+            )
 
-    def add_pizza_to_cart(self, index: int = 0):
-        self.click(f"{self.pizza_card}:nth-child({index + 1}) {self.add_to_cart_btn}")
+            select = Select(board_pack_element)
+            logger.info("Поиск бортика с названием: %s", broad_name)
 
+            for option in select.options:
+                if broad_name in option.text:
+                    logger.info("Бортик '%s' найден, выполнение клика.", option.text)
+                    select.select_by_visible_text(option.text)
+                    logger.info("Бортик '%s' выбран.", broad_name)
+                    break
+            else:
+                logger.warning("Бортик с названием '%s' не найден.", broad_name)
 
-    def click_pizza_image(self, index: int = 0):
-        self.click(f"{self.pizza_card}:nth-child({index + 1}) {self.pizza_image}")
-
-
-    def get_cart_total(self) -> float:
-        total_text = self.page.text_content(self.cart_total)
-        return float(total_text.replace('₽', '').replace(',', '.').strip())
-
-
-    def navigate_slider_next(self):
-        self.click(self.slider_next)
-
-
-    def navigate_slider_prev(self):
-        self.click(self.slider_prev)
-
-
-    def go_to_my_account(self):
-        self.click(self.my_account_btn)
-
-
-    def go_to_bonus_program(self):
-        self.click(self.bonus_program_btn)
+    @allure.step("Добавление товара в корзину")
+    def add_to_cart_with_boarder(self):
+        logger.info("Ожидание появления кнопки добавления товара в корзину.")
+        self.wait.until(ec.presence_of_element_located(self.ADD_TO_CART_BUTTON)).click()
+        logger.info("Товар добавлен в корзину.")

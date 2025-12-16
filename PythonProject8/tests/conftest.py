@@ -15,9 +15,10 @@ def pytest_runtest_makereport(item, call):
     logger = setup_logger('test_report')
     if report.when == "call":
         if report.failed:
-            logger.error(f"Тест {item.name} завершился с ошибкой")
-        else:
-            logger.info(f"Тест {item.name} выполнен успешно")
+            pass
+            #logger.error(f"Тест {item.name} завершился с ошибкой")
+        #else:
+            #logger.info(f"Тест {item.name} выполнен успешно")
 
 
 def pytest_addoption(parser):
@@ -36,6 +37,9 @@ def base_url(request):
     return request.config.getoption("--base-url", default="https://pizzeria.skillbox.cc")
 
 
+#def base_url():
+    #return "https://pizzeria.skillbox.cc"
+
 @pytest.fixture(autouse=True)
 def log_test_start(request):
     logger = setup_logger("test_logger")
@@ -44,26 +48,24 @@ def log_test_start(request):
     logger.info(f"Завершение теста: {request.node.name}")
 
 
-def pytest_configure(config):
-    config.addinivalue_line(
-    "markers",
-    "playwright: mark test as playwright test"
-    )
-    config.addinivalue_line(
-    "markers",
-    "selenium: mark test as selenium test"
-    )
-
-
-def pytest_configure(config):
-    config.addinivalue_line("markers", "playwright: mark test as playwright test")
-    config.addinivalue_line("markers", "selenium: mark test as selenium test")
-    config.addinivalue_line("markers", "network: test with network interception")
-
-
 def pytest_collection_modifyitems(items, config):
     for item in items:
         if "playwright" in str(item.fspath).lower():
             item.add_marker(pytest.mark.playwright)
         elif "selenium" in str(item.fspath).lower():
             item.add_marker(pytest.mark.selenium)
+
+
+def pytest_configure(config):
+    config.addinivalue_line(
+    "markers",
+    "framework:selenium - тест для Selenium"
+    )
+    config.addinivalue_line(
+    "markers",
+    "framework:playwright - тест для Playwright"
+    )
+    config.addinivalue_line(
+    "markers",
+    "network: тест с мокированием сети (Playwright)"
+    )
