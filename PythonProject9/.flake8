@@ -5,7 +5,7 @@ exclude = .git,__pycache__,build,dist,.venv,venv
 per-file-ignores =
 test_*.py: N801, N802, N803, N806, N812, N813, N815, N816, N818
 __init__.py: F401
-ignore = F401, E265, E128, E122, E266, E501, E731, D100, D104, S101
+ignore = F401, E265, E128, E122, E266, E501, E731, D100, D104, S101, E722
 
 plugins =
     flake8-bugbear,

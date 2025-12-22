@@ -14,7 +14,6 @@ class BonusPage(BasePage):
     USER_PHONE_FIELD = ("id", "bonus_phone")
     SUBMIT_BUTTON = ("class name", "woocommerce-Button")
     SUCCESS_MESSAGE = ("xpath", "//div[@id='bonus_main']/h3")
-    #ERROR_MESSAGE = ("id", "bonus_content")
 
     @allure.step("Открыть страницу бонусной программы")
     def open(self):

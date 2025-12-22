@@ -7,3 +7,4 @@ class Links:
     BONUS_URL = "https://pizzeria.skillbox.cc/bonus/"
     ORDER_URL = "https://pizzeria.skillbox.cc/checkout/"
     MY_ACCOUNT_URL = "https://pizzeria.skillbox.cc/my-account/"
+    MENU_URL = "https://pizzeria.skillbox.cc/product-category/menu/"

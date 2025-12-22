@@ -4,6 +4,9 @@ import allure
 from selenium.webdriver.support import expected_conditions as ec
 from base.base_page import BasePage
 from configuration.links import Links
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
 
 
 logger = logging.getLogger(__name__)
@@ -22,6 +25,8 @@ class OrderPage(BasePage):
     DELIVERY_PAYMENT_METOD = ("xpath", "//input[@id='payment_method_cod']")
     CHECKBOX = ("xpath", "//input[@type='checkbox']")
     DELIVERY_DATA = ("id", "order_date")
+    DATA_CALENDAR = ("xpath", './/p[@class="woocommerce-input-wrapper"]')
+    TOMORROW_OPTION = ("xpath", '')
     CONFIRM_ORDER_BUTTON = ("id", "place_order")
     SUCCESS_MESSAGE_ASSERT_ORDER = (
         "xpath",
@@ -33,6 +38,10 @@ class OrderPage(BasePage):
     )
     PHONE_ASSERT_ORDER = ("xpath", './/p[@class="woocommerce-customer-details--phone"]')
     ALL_ASSERT_ADDRESS_ORDER = ("xpath", ".//address")
+
+    def __init__(self, driver):
+        super().__init__(driver)
+        self.select_tomorrow_delivery = None
 
     def fill_user_data(
         self, first_name, last_name, address, city, state, postcode, phone
@@ -69,7 +78,7 @@ class OrderPage(BasePage):
             ).send_keys(phone)
             logger.info(f"Заполнен телефон {phone}")
 
-    @allure.step("Ввод завтрашней даты в форму овормления заказа")
+    @allure.step("Ввод завтрашней даты в форму оформления заказа")
     def insert_delivery_data(self):
         tomorrow = datetime.now() + timedelta(days=1)
         formatted_date = tomorrow.strftime("%d.%m.%Y")
@@ -143,3 +152,20 @@ class OrderPage(BasePage):
         ).text
         assert as_phone == phone
         logger.info("Телефон заказа совпадает с ожидаемым")
+
+    @allure.step("Выбор даты доставки 'завтра'")
+    def select_tomorrow_delivery_date(self):
+        date_input = WebDriverWait(self.driver, 10).until(
+            ec.presence_of_element_located((By.ID, "order_date"))
+        )
+        tomorrow = datetime.now() + timedelta(days=1)
+        date_to_send = tomorrow.strftime('%d.%m.%Y')
+        date_input.clear()
+        date_input.send_keys(date_to_send)
+        print(f"В поле введена дата: {date_to_send}")
+
+    def get_delivery_date(self):
+        pass
+
+    #def WabDriverWait(driver, param):
+        #pass

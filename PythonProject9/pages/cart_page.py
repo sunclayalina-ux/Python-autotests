@@ -1,9 +1,13 @@
 import logging
 import time
 import allure
+from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as ec
 from base.base_page import BasePage
 from configuration.links import Links
+import re
+from selenium.webdriver import ActionChains
+
 
 logger = logging.getLogger(__name__)
 
@@ -32,6 +36,9 @@ class CartPage(BasePage):
     TOTAL_PRICE = ("xpath", "//tr[@class='cart-subtotal']//bdi")
     PRICE_WITH_PROMO = ("xpath", "//tr[@class='order-total']//bdi")
     CARD_UPDATE_BUTTON = ("xpath", "//button[@value='Обновить корзину']")
+    CART_TOTAL = ("xpath", "//a[@title='View your shopping cart']")
+    QUANTITY_INPUT = (
+        "xpath", "//tr[td[@class='product-name']//a[contains(text(), '{product_name}')]]//input[@type='number']")
 
     def insert_valide_promocode(self, code, text):
         with allure.step(
@@ -160,7 +167,7 @@ class CartPage(BasePage):
             quantity = self.wait.until(
                 ec.presence_of_element_located(quantity_selector)
             )
-            quantity_value = quantity.get_attribute("value")  # Используем get_attribute
+            quantity_value = quantity.get_attribute("value")
             logger.info("Количество пиццы в корзине: %s", quantity_value)
 
             return pizza_present, cheesy_crust_present, quantity_value
@@ -193,3 +200,108 @@ class CartPage(BasePage):
             )
             self.wait.until(ec.visibility_of_element_located(delete_button)).click()
             logger.info("Пицца '%s' удалена из корзины", pizza_name)
+
+    @allure.step("Получение стоимости корзины из хедера")
+    def get_cart_total(self):
+        total = self.wait.until(
+            ec.presence_of_element_located(self.CART_TOTAL)).text
+        cleaned_text = re.sub(r'[^\d,\.]', '', total).replace(',', '.')
+        logger.info(f"Cтоимость корзины: {total}")
+        return float(cleaned_text)
+
+    @allure.step("Изменение количества товара с помощью стрелок")
+    def change_quantity_with_arrows(self, product_name, quantity_value):
+        logger.info(f"Изменение количества товара '{product_name}' на {quantity_value}")
+        quantity_selector = (
+            "xpath",
+            f"//tr[td[contains(@class,'product-name') and contains(.,'{product_name}')]]//input[@type='number']",
+        )
+        quantity_input = self.wait.until(
+            ec.presence_of_element_located(quantity_selector)
+        )
+        quantity_input.clear()
+        quantity_input.send_keys(quantity_value)
+        new_value = quantity_input.get_attribute("value")
+        logger.info(f"Новое количество: {new_value}")
+        return int(new_value)
+
+    @allure.step("Проверка состава корзины")
+    def verify_cart_contents(self, expected_items):
+        CART_ITEMS = ("xpath", "//tr[contains(@class, 'cart_item')]")
+        cart_items = self.wait.until(
+        ec.presence_of_all_elements_located(CART_ITEMS)
+        )
+
+        assert len(cart_items) == len(expected_items), \
+        f"Ожидалось {len(expected_items)} товаров, найдено {len(cart_items)}"
+
+        logger.info(f"Найдено {len(cart_items)} товаров в корзине")
+        return True
+
+    def apply_promo_code(self, code):
+        try:
+            self.wait.until(
+            ec.element_to_be_clickable(("xpath", "//a[contains(text(), 'Есть купон?')]"))
+            ).click()
+        except:
+            pass
+
+        coupon_field = self.wait.until(
+        ec.presence_of_element_located(("id", "coupon_code"))
+        )
+        coupon_field.clear()
+        coupon_field.send_keys(code)
+
+        self.wait.until(
+        ec.element_to_be_clickable(("name", "apply_coupon"))
+        ).click()
+        time.sleep(2)
+
+    def get_coupon_message(self):
+        try:
+            try:
+                message = self.wait.until(
+                ec.presence_of_element_located(("css selector", ".woocommerce-message"))
+                ).text
+                return message
+            except:
+                message = self.wait.until(
+                ec.presence_of_element_located(("css selector", ".woocommerce-error"))
+                ).text
+                return message
+        except:
+            return ""
+
+    def is_discount_applied(self):
+        try:
+            discount = self.driver.find_element(By.CSS_SELECTOR, "tr.cart-discount")
+            return discount.is_displayed()
+        except:
+            return False
+
+    def remove_coupon(self):
+        try:
+            remove_btn = self.driver.find_element(
+            By.XPATH, "//a[contains(@class, 'woocommerce-remove-coupon')]"
+            )
+            remove_btn.click()
+            time.sleep(2)
+        except:
+            pass
+
+    def get_quantity_input(self, product_name):
+        pass
+
+    def get_product_price(self, product_name):
+        price_selector = (
+        "xpath",
+        f"//tr[td[contains(@class,'product-name') and contains(.,'{product_name}')]]//span[@class='woocommerce-Price-amount amount']"
+        )
+        try:
+            price_element = self.wait.until(
+            ec.presence_of_element_located(price_selector)
+            )
+            price_text = price_element.text
+            return float(price_text.replace('₽', '').replace(',', '.').strip())
+        except:
+            return 0.0

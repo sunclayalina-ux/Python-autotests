@@ -15,3 +15,14 @@ class MyAccountPage(BasePage):
     def click_register_button(self):
         self.wait.until(ec.element_to_be_clickable(self.REGISTER_BUTTON)).click()
         logger.info("Переход на страницу регистрации")
+
+    def is_user_logged_in(self):
+        try:
+            self.wait.until(
+            ec.presence_of_element_located(
+            ("xpath", "//a[contains(text(), 'Выйти')]")
+            )
+            )
+            return True
+        except:
+            return False

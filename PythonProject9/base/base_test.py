@@ -6,6 +6,7 @@ from pages.main_page import MainPage
 from pages.my_account_page import MyAccountPage
 from pages.order_page import OrderPage
 from pages.user_page import RegisterPage
+from pages.menu_page import MenuPage
 
 
 class BaseTest:
@@ -17,6 +18,7 @@ class BaseTest:
     order_page: OrderPage
     desert_page: DesertsPage
     my_account_page: MyAccountPage
+    menu_page: MenuPage
 
     @pytest.fixture(autouse=True)
     def setup(self, request, driver):
@@ -30,3 +32,4 @@ class BaseTest:
         request.cls.order_page = OrderPage(driver)
         request.cls.desert_page = DesertsPage(driver)
         request.cls.my_account_page = MyAccountPage(driver)
+        request.cls.menu_page = MenuPage(driver)

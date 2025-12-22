@@ -22,7 +22,8 @@ class MainPage(BasePage):
     #PIZZA_CARD = (By.CSS_SELECTOR, '[data-product_id="425"]')
     PIZZA_CARD2 = (By.XPATH, "//li[contains(@class,'slick-slide slick-active')]//a[@title='Пицца «Ветчина и грибы»']//img[@class='attachment-shop_catalog size-shop_catalog wp-post-image']")
     PIZZA_CARD = (By.XPATH, "//li[contains(@class,'slick-slide slick-active')]//a[@title='Пицца «Рай»']//img[@class='attachment-shop_catalog size-shop_catalog wp-post-image']")
-    #PIZZA_CARD = (By.CSS_SELECTOR, ".pizza-slider .product-card")
+
+    #PIZZA_CARD1 = (By.XPATH, "//li[contains(@class,'slick-slide slick-active')]//a[contains(@title,'Пицца «4 в 1»')]")
     # //*[@id="accesspress_store_product-5"]
     PIZZA_1 = (By.CSS_SELECTOR, '[data-product_id="425"]')
     PIZZA_2 = (By.CSS_SELECTOR, '[data-product_id="423"]')
