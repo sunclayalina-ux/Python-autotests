@@ -7,5 +7,7 @@
 https://docs.google.com/spreadsheets/d/1aM3fkGy195uVVF9XtDJY5hpcOS_t_pgpJYWKzDJPhuc/edit?gid=0#gid=0
 
 YouGile доски:
+1) Доска по проекту Сервис поиска кино
 https://ru.yougile.com/board/bqiwn01b1bcz
+2) Доска по проекту автотестирования сайта Пиццерии
 https://ru.yougile.com/board/42ayhmgz90su
